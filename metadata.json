@@ -1,0 +1,8 @@
+{
+  "name": "Aeroforestry",
+  "description": "Next-generation agriculture technology combining aerial insights with AI-driven forestry management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
